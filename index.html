@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー | 周期リマインダー</title>
+<style>
+  :root { --teal: #00897B; --ink: #1f2b2a; --muted: #5a6b69; --line: #e0e7e6; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 20px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
+                 "Noto Sans JP", Meiryo, sans-serif;
+    color: var(--ink); line-height: 1.8; background: #fff;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header {
+    border-bottom: 4px solid var(--teal); padding: 32px 0 16px; margin-bottom: 8px;
+  }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; color: var(--teal); }
+  h2 {
+    font-size: 1.1rem; margin: 32px 0 8px; padding-top: 8px;
+    border-top: 1px solid var(--line); color: var(--ink);
+  }
+  .updated { color: var(--muted); font-size: .9rem; margin: 0; }
+  ul { padding-left: 1.2em; }
+  li { margin: 4px 0; }
+  a { color: var(--teal); }
+  .lang-switch { margin: 16px 0 0; font-size: .9rem; }
+  .lang-switch a { margin-right: 12px; text-decoration: none; }
+  section.lang { display: none; }
+  section.lang:target { display: block; }
+  /* default: show JA when no hash / #ja */
+  #ja { display: block; }
+  #ja:target { display: block; }
+  body:has(#en:target) #ja { display: none; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .85rem; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="lang-switch">
+    <a href="#ja">日本語</a><a href="#en">English</a>
+  </div>
+
+  <section class="lang" id="ja">
+    <header>
+      <h1>プライバシーポリシー</h1>
+      <p class="updated">周期リマインダー ／ 最終更新日: 2026年6月11日</p>
+    </header>
+    <p>「周期リマインダー」(以下「本アプリ」)の開発者 Purin_Labo(以下「当方」)は、利用者のプライバシーを尊重します。</p>
+
+    <h2>取得する情報</h2>
+    <p>本アプリは、利用者に関する個人情報を収集せず、開発者の運営するサーバーへ送信することもありません(本アプリ専用のサーバーは存在しません)。</p>
+    <ul>
+      <li>アカウント登録は不要です。</li>
+      <li>入力されたタスク名・周期日数・実施日などのデータは、すべて端末内のデータベースにのみ保存されます。これらが端末外に送信されることはありません。</li>
+      <li>本アプリは、広告SDK・アクセス解析・トラッキングの類を一切使用しません。</li>
+    </ul>
+
+    <h2>ネットワーク通信について</h2>
+    <p>本アプリ自身は、利用者のデータを外部に送信する通信を行いません。例外は、後述のアプリ内課金です。アプリ内課金の購入・復元は、Apple App Store / Google Play が提供する標準の仕組みを通じて各社のサーバーと通信することで成立します。この通信および取り扱われる情報は、Apple / Google のプライバシーポリシーに従います。</p>
+
+    <h2>通知</h2>
+    <p>本アプリは、設定された日時に端末のローカル通知機能を使用してリマインドを表示します。これらの通知は端末内で処理され、外部に送信されることはありません。</p>
+
+    <h2>アプリ内課金</h2>
+    <p>本アプリには、登録できるタスク数の上限を解放する非消耗型のアプリ内課金が含まれます(無料では最大5件まで登録できます)。決済処理はApple App Store / Google Playの提供する仕組みを通じて行われ、本アプリ自体が決済情報・カード情報を取得することはありません。</p>
+
+    <h2>データの削除</h2>
+    <p>本アプリをアンインストールすると、端末内に保存されたすべてのデータが削除されます。</p>
+
+    <h2>お問い合わせ</h2>
+    <p>本ポリシーに関するお問い合わせは、下記までご連絡ください。</p>
+    <ul>
+      <li>開発者: Purin_Labo</li>
+      <li>メール: <a href="mailto:purinlabo@gmail.com">purinlabo@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <section class="lang" id="en">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Cycle Reminder / Last updated: June 11, 2026</p>
+    </header>
+    <p>Purin_Labo (the "Developer"), the developer of "Cycle Reminder" (the "App"), respects your privacy.</p>
+
+    <h2>Information We Collect</h2>
+    <p>The App does not collect personal information, nor does it transmit any data to servers operated by the developer (there is no server dedicated to this App).</p>
+    <ul>
+      <li>No account registration is required.</li>
+      <li>Task names, cycle lengths, and completion dates you enter are stored only in a local database on your device and are never sent off the device.</li>
+      <li>The App does not use any advertising SDKs, analytics, or tracking.</li>
+    </ul>
+
+    <h2>Network Communication</h2>
+    <p>The App itself does not transmit your data over the network. The only exception is in-app purchases (below). Purchasing or restoring a purchase is carried out through the standard mechanisms provided by the Apple App Store / Google Play, which communicate with their respective servers. Such communication and any data handled by it are governed by Apple's / Google's privacy policies.</p>
+
+    <h2>Notifications</h2>
+    <p>The App uses your device's local notification feature to remind you at the times you configure. These notifications are processed entirely on your device.</p>
+
+    <h2>In-App Purchases</h2>
+    <p>The App offers a one-time, non-consumable in-app purchase that removes the limit on the number of tasks you can register (the free tier allows up to 5 tasks). Payment processing is handled entirely by the Apple App Store / Google Play; the App itself never receives your payment or card information.</p>
+
+    <h2>Data Deletion</h2>
+    <p>Uninstalling the App removes all data stored on your device.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this policy, please contact:</p>
+    <ul>
+      <li>Developer: Purin_Labo</li>
+      <li>Email: <a href="mailto:purinlabo@gmail.com">purinlabo@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <footer>© 2026 Purin_Labo</footer>
+</div>
+</body>
+</html>
